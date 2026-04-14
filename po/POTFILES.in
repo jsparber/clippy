@@ -1,0 +1,8 @@
+# List of source files containing translatable strings.
+# Please keep this file sorted alphabetically.
+data/cx.modal.clippy.desktop.in
+data/cx.modal.clippy.metainfo.xml.in
+data/cx.modal.clippy.gschema.xml
+src/main.js
+src/window.js
+src/window.ui

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Clippy
+Exec=cx.modal.clippy
+Icon=cx.modal.clippy
+Terminal=false
+Type=Application
+Categories=Utility;
+Keywords=GTK;
+StartupNotify=true
+DBusActivatable=true
