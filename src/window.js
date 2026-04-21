@@ -94,8 +94,7 @@ export const ClippyWindow = GObject.registerClass({
     add_paste(text, datetime) {
         const subtitle = datetime.to_local().format("%B %-e %Y at %H:%M");
         const row = new Adw.ActionRow({subtitle, title: text, selectable: false});
-        row.add_prefix(new Gtk.Image({icon_name: "system-users-symbolic"}));
-        const copy_button = new Gtk.Button({icon_name: "edit-copy-symbolic", valign: Gtk.Align.CENTER});
+        const copy_button = new Gtk.Button({icon_name: "edit-copy-symbolic", valign: Gtk.Align.CENTER, css_classes: ["flat"]});
         copy_button.connect("clicked", (button) => {
             const clipboard = button.get_clipboard();
             clipboard.set(text);
